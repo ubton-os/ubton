@@ -1,0 +1,12 @@
+# Build output
+ubton-build/.work/
+ubton-build/out/
+out/
+dist/
+*.iso
+*.deb
+*.buildinfo
+*.changes
+*.dsc
+*.tar.*
+__pycache__/

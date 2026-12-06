@@ -1,0 +1,15 @@
+[submodule "ubton-build"]
+	path = ubton-build
+	url = https://github.com/ubton-os/ubton-build.git
+[submodule "ubton-desktop"]
+	path = ubton-desktop
+	url = https://github.com/ubton-os/ubton-desktop.git
+[submodule "ubton-firefox"]
+	path = ubton-firefox
+	url = https://github.com/ubton-os/ubton-firefox.git
+[submodule "ubton-installer"]
+	path = ubton-installer
+	url = https://github.com/ubton-os/ubton-installer.git
+[submodule "ubton-packages"]
+	path = ubton-packages
+	url = https://github.com/ubton-os/ubton-packages.git
